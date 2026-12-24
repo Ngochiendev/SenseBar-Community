@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/Ngochiendev/SenseBar-Community/discussions/categories/q-a
+    about: Get help using SenseBar. Please ask questions here, not in issues.
+  - name: Share an idea or setup
+    url: https://github.com/Ngochiendev/SenseBar-Community/discussions
+    about: Start an open discussion with other SenseBar users.
+  - name: Translate a whole language
+    url: https://github.com/Ngochiendev/SenseBar-Community/discussions/categories/translations
+    about: Tell us before you review a whole language or add a new one. For a few phrases, use the Translation fix form.
+  - name: Report a security problem
+    url: https://github.com/Ngochiendev/SenseBar-Community/security/advisories/new
+    about: Report security problems privately. Never post them in a public issue.

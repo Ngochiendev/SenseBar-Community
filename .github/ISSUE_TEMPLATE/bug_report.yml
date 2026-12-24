@@ -1,0 +1,106 @@
+name: Bug report
+description: Something in SenseBar does not work as expected.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. Please fill in every required field so the problem can be reproduced.
+        You can write in English or Vietnamese. Do not report security problems here. See [SECURITY.md](https://github.com/Ngochiendev/SenseBar-Community/blob/main/SECURITY.md).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and did not find this bug.
+          required: true
+        - label: I am using the latest version of SenseBar.
+          required: false
+  - type: input
+    id: sensebar-version
+    attributes:
+      label: SenseBar version
+      description: Find it in SenseBar Settings → About.
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Find it in Apple menu → About This Mac.
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac type
+      options:
+        - Apple Silicon (M1 or later)
+        - Intel
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Feature
+      description: Which part of SenseBar has the problem?
+      options:
+        - Dynamic Island & media
+        - Capture & Capture Studio
+        - Clipboard
+        - File Tray & Converter
+        - Audio Studio
+        - Presentation & Script Reader
+        - Downloads & device alerts
+        - Display controls
+        - Translate & Dictionary
+        - Selection Action Bar
+        - Setup, Settings, or updates
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps that cause the problem.
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead? Attach screenshots or a short screen recording if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only once
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Additional details
+      description: |
+        For example: the app you were using, number of displays, connected accessories, or an error message.
+        Remove personal information such as your name, email address, and serial numbers.
