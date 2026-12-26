@@ -6,7 +6,7 @@
 
 Điều khiển nhạc, chuyển tệp và quay màn hình từ Đảo động trên Mac.
 
-**[▶ Xem tổng quan · 1:33](assets/showcase/demo/SenseBar-VI.mp4)** · **[Tải cho Mac](https://sensebar.site/#install)** · [Website](https://sensebar.site) · [Thảo luận](https://github.com/Ngochiendev/SenseBar-Community/discussions)
+**[▶ Xem tổng quan · 1:33](https://www.sensebar.site/showcase/demo/SenseBar-VI.mp4?v=92.5-v2)** · **[Tải cho Mac](https://sensebar.site/#install)** · [Website](https://sensebar.site) · [Thảo luận](https://github.com/Ngochiendev/SenseBar-Community/discussions)
 
 [English](README.md) · **Tiếng Việt**
 
@@ -20,12 +20,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/island/dynamic-island-notch.mp4"><img src="assets/island/dynamic-island-notch.webp" alt="Tai thỏ MacBook" width="410"></a><br><strong><a href="assets/island/dynamic-island-notch.mp4">▶ Tai thỏ MacBook</a></strong> <code>⌃⌥Space</code><br>Mở vùng quanh camera để chuyển bài hoặc đổi công cụ. Thu gọn để theo dõi nhạc đang phát.</td>
-<td width="50%" valign="top"><a href="assets/island/dynamic-island-capsule.mp4"><img src="assets/island/dynamic-island-capsule.webp" alt="Viên nang nổi" width="410"></a><br><strong><a href="assets/island/dynamic-island-capsule.mp4">▶ Viên nang nổi</a></strong> <code>⌃⌥H</code><br>Dùng cùng bộ công cụ trên màn hình ngoài hoặc Mac không có tai thỏ. Ẩn hoặc hiện khi cần.</td>
+<td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/Ngochiendev/SenseBar-Community@0f25517/assets/island/dynamic-island-notch.mp4"><img src="assets/island/notch-wide.jpg" alt="Tai thỏ MacBook" width="410"></a><br><strong><a href="https://cdn.jsdelivr.net/gh/Ngochiendev/SenseBar-Community@0f25517/assets/island/dynamic-island-notch.mp4">▶ Tai thỏ MacBook</a></strong> <code>⌃⌥Space</code><br>Mở vùng quanh camera để chuyển bài hoặc đổi công cụ. Thu gọn để theo dõi nhạc đang phát.</td>
+<td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/Ngochiendev/SenseBar-Community@0f25517/assets/island/dynamic-island-capsule.mp4"><img src="assets/island/dynamic-island-capsule.webp" alt="Viên nang nổi" width="410"></a><br><strong><a href="https://cdn.jsdelivr.net/gh/Ngochiendev/SenseBar-Community@0f25517/assets/island/dynamic-island-capsule.mp4">▶ Viên nang nổi</a></strong> <code>⌃⌥H</code><br>Dùng cùng bộ công cụ trên màn hình ngoài hoặc Mac không có tai thỏ. Ẩn hoặc hiện khi cần.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/01-music.mp4"><img src="assets/showcase/vi/capsule/01-music.webp" alt="Nhạc & video" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/01-music.mp4">▶ Nhạc & video</a></strong><br>Tua trên thanh thời gian, chuyển bài và xem ảnh bìa. Với YouTube, mở danh sách phát tiếp theo để chọn video.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/lock-screen.mp4"><img src="assets/showcase/vi/lock-screen.jpg" alt="Nhạc trên màn hình khóa" width="410"></a><br><strong><a href="assets/showcase/vi/lock-screen.mp4">▶ Nhạc trên màn hình khóa</a></strong><br>Chọn bài và điều khiển phát nhạc ngay trên màn hình khóa với ứng dụng được hỗ trợ.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/01-music.mp4"><img src="assets/showcase/vi/capsule/01-music.webp" alt="Nhạc & video" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/01-music.mp4">▶ Nhạc & video</a></strong><br>Tua trên thanh thời gian, chuyển bài và xem ảnh bìa. Với YouTube, mở danh sách phát tiếp theo để chọn video.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/lock-screen.mp4"><img src="assets/showcase/vi/lock-screen.jpg" alt="Nhạc trên màn hình khóa" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/lock-screen.mp4">▶ Nhạc trên màn hình khóa</a></strong><br>Chọn bài và điều khiển phát nhạc ngay trên màn hình khóa với ứng dụng được hỗ trợ.</td>
 </tr>
 </table>
 
@@ -42,16 +42,16 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/02-filetray.mp4"><img src="assets/showcase/vi/capsule/02-filetray.webp" alt="Khay tệp" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/02-filetray.mp4">▶ Khay tệp</a></strong> <code>⌃⌥T</code><br>Kéo tệp vào khay, chuyển sang cửa sổ đích rồi thả tệp vào đó. Bạn có thể gom nhiều tệp trước khi chuyển.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/03-clipboard.mp4"><img src="assets/showcase/vi/capsule/03-clipboard.webp" alt="Lịch sử sao chép" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/03-clipboard.mp4">▶ Lịch sử sao chép</a></strong> <code>⇧⌘V</code><br>Tìm và ghim nội dung trên Đảo động hoặc cạnh màn hình. Lấy chữ từ ảnh và loại trừ ứng dụng nhạy cảm.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/02-filetray.mp4"><img src="assets/showcase/vi/capsule/02-filetray.webp" alt="Khay tệp" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/02-filetray.mp4">▶ Khay tệp</a></strong> <code>⌃⌥T</code><br>Kéo tệp vào khay, chuyển sang cửa sổ đích rồi thả tệp vào đó. Bạn có thể gom nhiều tệp trước khi chuyển.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/03-clipboard.mp4"><img src="assets/showcase/vi/capsule/03-clipboard.webp" alt="Lịch sử sao chép" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/03-clipboard.mp4">▶ Lịch sử sao chép</a></strong> <code>⇧⌘V</code><br>Tìm và ghim nội dung trên Đảo động hoặc cạnh màn hình. Lấy chữ từ ảnh và loại trừ ứng dụng nhạy cảm.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Hàng đợi dán</strong> <code>2.1.0</code><br>Xếp nhiều mục theo thứ tự rồi dùng lệnh Dán tiếp theo để điền từng ô trong biểu mẫu.</td>
 <td width="50%" valign="top"><strong>Chuyển đổi định dạng</strong><br>Chọn tệp trong khay để đổi định dạng ảnh, tài liệu, âm thanh, video hoặc dữ liệu. Có thể đổi ảnh nhanh từ Finder.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/notifications/21-banner-archive-success.mp4"><img src="assets/showcase/vi/notifications/21-banner-archive-success.webp" alt="Nén & giải nén" width="410"></a><br><strong><a href="assets/showcase/vi/notifications/21-banner-archive-success.mp4">▶ Nén & giải nén</a></strong><br>Dùng menu ngữ cảnh trong Finder để nén hoặc giải nén. Có thể đặt mật khẩu cho ZIP. Video minh họa thông báo khi hoàn tất.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/notifications/28-droplet-download-progress.mp4"><img src="assets/showcase/vi/notifications/28-droplet-download-progress.webp" alt="Theo dõi tải xuống" width="410"></a><br><strong><a href="assets/showcase/vi/notifications/28-droplet-download-progress.mp4">▶ Theo dõi tải xuống</a></strong><br>Xem tiến độ trên Đảo động trong lúc làm việc và nhận thông báo khi tải xong.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/notifications/21-banner-archive-success.mp4"><img src="assets/showcase/vi/notifications/21-banner-archive-success.webp" alt="Nén & giải nén" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/notifications/21-banner-archive-success.mp4">▶ Nén & giải nén</a></strong><br>Dùng menu ngữ cảnh trong Finder để nén hoặc giải nén. Có thể đặt mật khẩu cho ZIP. Video minh họa thông báo khi hoàn tất.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/notifications/28-droplet-download-progress.mp4"><img src="assets/showcase/vi/notifications/28-droplet-download-progress.webp" alt="Theo dõi tải xuống" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/notifications/28-droplet-download-progress.mp4">▶ Theo dõi tải xuống</a></strong><br>Xem tiến độ trên Đảo động trong lúc làm việc và nhận thông báo khi tải xong.</td>
 </tr>
 </table>
 
@@ -59,12 +59,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/capture-ocr.mp4"><img src="assets/showcase/vi/capsule/capture-ocr.webp" alt="Chụp ảnh, OCR & QR" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/capture-ocr.mp4">▶ Chụp ảnh, OCR & QR</a></strong> <code>OCR ⌃⌥O</code><br>Chọn vùng, cửa sổ hoặc toàn màn hình. Chú thích, ghim ảnh, lấy chữ hoặc đọc mã QR. Mở lịch sử để tìm lại ảnh.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/recording-clean.mp4"><img src="assets/showcase/vi/capsule/recording-clean.webp" alt="Quay màn hình" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/recording-clean.mp4">▶ Quay màn hình</a></strong> <code>⌃⌥R</code><br>Chọn vùng quay và nguồn âm thanh. Thêm micro, âm thanh hệ thống hoặc webcam. Tạm dừng và tiếp tục từ Đảo động.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/capture-ocr.mp4"><img src="assets/showcase/vi/capsule/capture-ocr.webp" alt="Chụp ảnh, OCR & QR" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/capture-ocr.mp4">▶ Chụp ảnh, OCR & QR</a></strong> <code>OCR ⌃⌥O</code><br>Chọn vùng, cửa sổ hoặc toàn màn hình. Chú thích, ghim ảnh, lấy chữ hoặc đọc mã QR. Mở lịch sử để tìm lại ảnh.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/recording-clean.mp4"><img src="assets/showcase/vi/capsule/recording-clean.webp" alt="Quay màn hình" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/recording-clean.mp4">▶ Quay màn hình</a></strong> <code>⌃⌥R</code><br>Chọn vùng quay và nguồn âm thanh. Thêm micro, âm thanh hệ thống hoặc webcam. Tạm dừng và tiếp tục từ Đảo động.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/studio-cut.mp4"><img src="assets/showcase/vi/capsule/studio-cut.webp" alt="Capture Studio · Cắt ghép" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/studio-cut.mp4">▶ Capture Studio · Cắt ghép</a></strong><br>Cắt đoạn thừa trên dòng thời gian, thêm chữ và phụ đề rồi lưu dự án để chỉnh tiếp.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/studio-regions.mp4"><img src="assets/showcase/vi/capsule/studio-regions.webp" alt="Capture Studio · Thu phóng" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/studio-regions.mp4">▶ Capture Studio · Thu phóng</a></strong><br>Chọn vùng cần nhấn mạnh để người xem theo dõi thao tác ở một phần nhỏ trên màn hình.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/studio-cut.mp4"><img src="assets/showcase/vi/capsule/studio-cut.webp" alt="Capture Studio · Cắt ghép" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/studio-cut.mp4">▶ Capture Studio · Cắt ghép</a></strong><br>Cắt đoạn thừa trên dòng thời gian, thêm chữ và phụ đề rồi lưu dự án để chỉnh tiếp.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/studio-regions.mp4"><img src="assets/showcase/vi/capsule/studio-regions.webp" alt="Capture Studio · Thu phóng" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/studio-regions.mp4">▶ Capture Studio · Thu phóng</a></strong><br>Chọn vùng cần nhấn mạnh để người xem theo dõi thao tác ở một phần nhỏ trên màn hình.</td>
 </tr>
 </table>
 
@@ -72,12 +72,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/selection-bar.mp4"><img src="assets/showcase/vi/capsule/selection-bar.webp" alt="Thanh thao tác" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/selection-bar.mp4">▶ Thanh thao tác</a></strong><br>Bôi đen văn bản để cắt, sao chép, dán, tìm kiếm, mở liên kết, tính toán hoặc dịch.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/06-translate.mp4"><img src="assets/showcase/vi/capsule/06-translate.webp" alt="Dịch & từ điển" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/06-translate.mp4">▶ Dịch & từ điển</a></strong> <code>⌃⌥D</code><br>Chọn văn bản để dịch trực tuyến, nghe phát âm hoặc tra từ trong từ điển macOS.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/selection-bar.mp4"><img src="assets/showcase/vi/capsule/selection-bar.webp" alt="Thanh thao tác" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/selection-bar.mp4">▶ Thanh thao tác</a></strong><br>Bôi đen văn bản để cắt, sao chép, dán, tìm kiếm, mở liên kết, tính toán hoặc dịch.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/06-translate.mp4"><img src="assets/showcase/vi/capsule/06-translate.webp" alt="Dịch & từ điển" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/06-translate.mp4">▶ Dịch & từ điển</a></strong> <code>⌃⌥D</code><br>Chọn văn bản để dịch trực tuyến, nghe phát âm hoặc tra từ trong từ điển macOS.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Chế độ trình chiếu</strong> <code>⌃⌥P</code><br>Trước khi chia sẻ màn hình, ẩn biểu tượng trên màn hình nền và dùng chế độ Tập trung để giảm gián đoạn.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/04-teleprompter.mp4"><img src="assets/showcase/vi/capsule/04-teleprompter.webp" alt="Máy nhắc chữ" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/04-teleprompter.mp4">▶ Máy nhắc chữ</a></strong><br>Đặt kịch bản gần camera. Dùng micro và nhận dạng giọng nói để cuộn theo nhịp đọc.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/04-teleprompter.mp4"><img src="assets/showcase/vi/capsule/04-teleprompter.webp" alt="Máy nhắc chữ" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/04-teleprompter.mp4">▶ Máy nhắc chữ</a></strong><br>Đặt kịch bản gần camera. Dùng micro và nhận dạng giọng nói để cuộn theo nhịp đọc.</td>
 </tr>
 </table>
 
@@ -86,11 +86,11 @@
 <table>
 <tr>
 <td width="50%" valign="top"><a href="assets/showcase/vi/settings/audio-studio-output.png"><img src="assets/showcase/vi/settings/audio-studio-mixer.png" alt="Audio Studio" width="410"></a><br><strong>Audio Studio</strong><br>Chọn đầu ra, chỉnh âm lượng từng ứng dụng từ 0–200% và cân chỉnh âm thanh bằng EQ 5 dải.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/notifications/09-banner-airpods.mp4"><img src="assets/showcase/vi/notifications/09-banner-airpods.webp" alt="Bluetooth & phụ kiện" width="410"></a><br><strong><a href="assets/showcase/vi/notifications/09-banner-airpods.mp4">▶ Bluetooth & phụ kiện</a></strong><br>Xem trạng thái kết nối và pin của phụ kiện tương thích. Bản 2.1.0 bổ sung kết nối và ngắt kết nối ngầm.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/notifications/09-banner-airpods.mp4"><img src="assets/showcase/vi/notifications/09-banner-airpods.webp" alt="Bluetooth & phụ kiện" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/notifications/09-banner-airpods.mp4">▶ Bluetooth & phụ kiện</a></strong><br>Xem trạng thái kết nối và pin của phụ kiện tương thích. Bản 2.1.0 bổ sung kết nối và ngắt kết nối ngầm.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/08-displays.mp4"><img src="assets/showcase/vi/capsule/08-displays.webp" alt="Điều khiển màn hình" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/08-displays.mp4">▶ Điều khiển màn hình</a></strong><br>Sắp xếp màn hình, chỉnh độ sáng và âm lượng trên thiết bị hỗ trợ. Theo dõi thay đổi ngay trên Đảo động.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/capsule/09-virtual-display.mp4"><img src="assets/showcase/vi/capsule/09-virtual-display.webp" alt="Màn hình ảo & PiP" width="410"></a><br><strong><a href="assets/showcase/vi/capsule/09-virtual-display.mp4">▶ Màn hình ảo & PiP</a></strong><br>Tạo màn hình HiDPI hoặc xem màn hình khác trong cửa sổ nổi. Từ 2.1.0, tương tác trực tiếp, kéo tệp và chuyển cửa sổ.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/08-displays.mp4"><img src="assets/showcase/vi/capsule/08-displays.webp" alt="Điều khiển màn hình" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/08-displays.mp4">▶ Điều khiển màn hình</a></strong><br>Sắp xếp màn hình, chỉnh độ sáng và âm lượng trên thiết bị hỗ trợ. Theo dõi thay đổi ngay trên Đảo động.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/capsule/09-virtual-display.mp4"><img src="assets/showcase/vi/capsule/09-virtual-display.webp" alt="Màn hình ảo & PiP" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/capsule/09-virtual-display.mp4">▶ Màn hình ảo & PiP</a></strong><br>Tạo màn hình HiDPI hoặc xem màn hình khác trong cửa sổ nổi. Từ 2.1.0, tương tác trực tiếp, kéo tệp và chuyển cửa sổ.</td>
 </tr>
 </table>
 
@@ -98,7 +98,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/vi/notifications/20-banner-message.mp4"><img src="assets/showcase/vi/notifications/20-banner-message.webp" alt="Thông báo tin nhắn" width="410"></a><br><strong><a href="assets/showcase/vi/notifications/20-banner-message.mp4">▶ Thông báo tin nhắn</a></strong><br>Chọn ứng dụng được phép hiển thị tin nhắn trên Đảo động trong phần Thông báo.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/notifications/20-banner-message.mp4"><img src="assets/showcase/vi/notifications/20-banner-message.webp" alt="Thông báo tin nhắn" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/notifications/20-banner-message.mp4">▶ Thông báo tin nhắn</a></strong><br>Chọn ứng dụng được phép hiển thị tin nhắn trên Đảo động trong phần Thông báo.</td>
 <td width="50%" valign="top"><a href="assets/showcase/vi/settings/settings-island.png"><img src="assets/showcase/vi/settings/settings-island.png" alt="Tùy chỉnh Đảo động" width="410"></a><br><strong>Tùy chỉnh Đảo động</strong><br>Chọn kiểu hiển thị và điều chỉnh cách Đảo động xuất hiện trên màn hình.</td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="assets/showcase/vi/settings/settings-updates.png"><img src="assets/showcase/vi/settings/settings-updates.png" alt="Cập nhật & chẩn đoán" width="410"></a><br><strong>Cập nhật & chẩn đoán</strong><br>Kiểm tra bản cập nhật tự động. Bản 2.1.0 thêm tùy chọn phân tích và báo cáo sự cố.</td>
-<td width="50%" valign="top"><a href="assets/showcase/vi/install/install.mp4"><img src="assets/showcase/vi/install/install.webp" alt="Cài đặt SenseBar" width="410"></a><br><strong><a href="assets/showcase/vi/install/install.mp4">▶ Cài đặt SenseBar</a></strong><br>Mở DMG, kéo SenseBar vào Applications rồi mở ứng dụng và cấp quyền Trợ năng khi được hỏi.</td>
+<td width="50%" valign="top"><a href="https://www.sensebar.site/showcase/vi/install/install.mp4"><img src="assets/showcase/vi/install/install.webp" alt="Cài đặt SenseBar" width="410"></a><br><strong><a href="https://www.sensebar.site/showcase/vi/install/install.mp4">▶ Cài đặt SenseBar</a></strong><br>Mở DMG, kéo SenseBar vào Applications rồi mở ứng dụng và cấp quyền Trợ năng khi được hỏi.</td>
 </tr>
 </table>
 
@@ -116,41 +116,41 @@
 <details>
 <summary><strong>Phụ kiện và pin (9)</strong></summary>
 
-- [▶ AirPods](assets/showcase/vi/notifications/09-banner-airpods.mp4)
-- [▶ AirPods Max](assets/showcase/vi/notifications/10-banner-airpods-max.mp4)
-- [▶ Bàn phím](assets/showcase/vi/notifications/11-banner-keyboard.mp4)
-- [▶ Chuột](assets/showcase/vi/notifications/12-banner-mouse.mp4)
-- [▶ Đang sạc](assets/showcase/vi/notifications/13-banner-charging.mp4)
-- [▶ Rút sạc](assets/showcase/vi/notifications/14-banner-unplugged.mp4)
-- [▶ Mac sắp hết pin](assets/showcase/vi/notifications/15-banner-mac-low.mp4)
-- [▶ Mac đầy pin](assets/showcase/vi/notifications/16-banner-mac-full.mp4)
-- [▶ Pin phụ kiện yếu](assets/showcase/vi/notifications/17-banner-accessory-low.mp4)
+- [▶ AirPods](https://www.sensebar.site/showcase/vi/notifications/09-banner-airpods.mp4)
+- [▶ AirPods Max](https://www.sensebar.site/showcase/vi/notifications/10-banner-airpods-max.mp4)
+- [▶ Bàn phím](https://www.sensebar.site/showcase/vi/notifications/11-banner-keyboard.mp4)
+- [▶ Chuột](https://www.sensebar.site/showcase/vi/notifications/12-banner-mouse.mp4)
+- [▶ Đang sạc](https://www.sensebar.site/showcase/vi/notifications/13-banner-charging.mp4)
+- [▶ Rút sạc](https://www.sensebar.site/showcase/vi/notifications/14-banner-unplugged.mp4)
+- [▶ Mac sắp hết pin](https://www.sensebar.site/showcase/vi/notifications/15-banner-mac-low.mp4)
+- [▶ Mac đầy pin](https://www.sensebar.site/showcase/vi/notifications/16-banner-mac-full.mp4)
+- [▶ Pin phụ kiện yếu](https://www.sensebar.site/showcase/vi/notifications/17-banner-accessory-low.mp4)
 
 </details>
 
 <details>
 <summary><strong>Âm lượng, độ sáng, tin nhắn và tệp (5)</strong></summary>
 
-- [▶ Âm lượng](assets/showcase/vi/notifications/18-hud-volume.mp4)
-- [▶ Độ sáng](assets/showcase/vi/notifications/19-hud-brightness.mp4)
-- [▶ Tin nhắn](assets/showcase/vi/notifications/20-banner-message.mp4)
-- [▶ Nén thành công](assets/showcase/vi/notifications/21-banner-archive-success.mp4)
-- [▶ Lỗi nén tệp](assets/showcase/vi/notifications/22-banner-archive-error.mp4)
+- [▶ Âm lượng](https://www.sensebar.site/showcase/vi/notifications/18-hud-volume.mp4)
+- [▶ Độ sáng](https://www.sensebar.site/showcase/vi/notifications/19-hud-brightness.mp4)
+- [▶ Tin nhắn](https://www.sensebar.site/showcase/vi/notifications/20-banner-message.mp4)
+- [▶ Nén thành công](https://www.sensebar.site/showcase/vi/notifications/21-banner-archive-success.mp4)
+- [▶ Lỗi nén tệp](https://www.sensebar.site/showcase/vi/notifications/22-banner-archive-error.mp4)
 
 </details>
 
 <details>
 <summary><strong>Sao chép, quay và tải xuống (9)</strong></summary>
 
-- [▶ Đã sao chép](assets/showcase/vi/notifications/23-droplet-copy.mp4)
-- [▶ Đếm ngược](assets/showcase/vi/notifications/24-droplet-countdown.mp4)
-- [▶ Đang quay](assets/showcase/vi/notifications/25-droplet-recording-solo.mp4)
-- [▶ Tạm dừng quay](assets/showcase/vi/notifications/26-droplet-recording-paused.mp4)
-- [▶ Nhạc và quay](assets/showcase/vi/notifications/27-droplet-music-recording.mp4)
-- [▶ Tiến độ tải](assets/showcase/vi/notifications/28-droplet-download-progress.mp4)
-- [▶ Đang tải](assets/showcase/vi/notifications/29-droplet-download-indeterminate.mp4)
-- [▶ Tải xong](assets/showcase/vi/notifications/30-droplet-download-complete.mp4)
-- [▶ Sao chép tệp](assets/showcase/vi/notifications/31-droplet-copy-file.mp4)
+- [▶ Đã sao chép](https://www.sensebar.site/showcase/vi/notifications/23-droplet-copy.mp4)
+- [▶ Đếm ngược](https://www.sensebar.site/showcase/vi/notifications/24-droplet-countdown.mp4)
+- [▶ Đang quay](https://www.sensebar.site/showcase/vi/notifications/25-droplet-recording-solo.mp4)
+- [▶ Tạm dừng quay](https://www.sensebar.site/showcase/vi/notifications/26-droplet-recording-paused.mp4)
+- [▶ Nhạc và quay](https://www.sensebar.site/showcase/vi/notifications/27-droplet-music-recording.mp4)
+- [▶ Tiến độ tải](https://www.sensebar.site/showcase/vi/notifications/28-droplet-download-progress.mp4)
+- [▶ Đang tải](https://www.sensebar.site/showcase/vi/notifications/29-droplet-download-indeterminate.mp4)
+- [▶ Tải xong](https://www.sensebar.site/showcase/vi/notifications/30-droplet-download-complete.mp4)
+- [▶ Sao chép tệp](https://www.sensebar.site/showcase/vi/notifications/31-droplet-copy-file.mp4)
 
 </details>
 
